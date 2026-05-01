@@ -3,6 +3,7 @@
 > [🇻🇳 Tiếng Việt](README.md) · 🇬🇧 **English**
 
 End-to-end LLM fine-tuning platform for Qwen2.5 (1.5B / 3B) with QLoRA, plus a bilingual (VI/EN) dark-theme web UI for data management, training monitoring, and model evaluation.
+Note: Recommend using a server with GPU for training job. Learn more about LLM or support us at learningmap.net
 
 ## Key features
 

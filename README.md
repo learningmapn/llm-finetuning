@@ -3,6 +3,7 @@
 > 🇻🇳 **Tiếng Việt** · [🇬🇧 English](README.en.md)
 
 Hệ thống fine-tuning LLM end-to-end cho Qwen2.5 (1.5B / 3B) với QLoRA, kèm web UI dark theme (song ngữ VI/EN) để quản lý dữ liệu, theo dõi training, và đánh giá mô hình.
+Chú ý: Khuyến nghị sử dụng máy có GPU khoẻ để thực hiện. Học thêm về LLM hoặc ủng hộ chúng tôi tại learningmap.net
 
 ## Tính năng chính
 
