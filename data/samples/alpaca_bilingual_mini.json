@@ -1,0 +1,802 @@
+[
+  {
+    "instruction": "Định nghĩa thuật ngữ 'fine-tuning' trong NLP.",
+    "input": "",
+    "output": "Fine-tuning là quá trình huấn luyện tiếp một mô hình đã được pretrain trên một tập dữ liệu nhỏ hơn, đặc thù theo nhiệm vụ, để cải thiện hiệu năng trên nhiệm vụ đó.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Define the term 'fine-tuning' in NLP.",
+    "input": "",
+    "output": "Fine-tuning is the process of further training a pretrained model on a smaller, task-specific dataset to improve performance on that task.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Liệt kê 3 ưu điểm của LoRA so với full fine-tuning.",
+    "input": "",
+    "output": "1) Giảm bộ nhớ vì chỉ huấn luyện ma trận hạng thấp; 2) Tốc độ huấn luyện nhanh hơn nhờ ít tham số; 3) Dễ chia sẻ adapter mà không cần phát hành lại toàn bộ mô hình.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "List three advantages of LoRA over full fine-tuning.",
+    "input": "",
+    "output": "1) Lower memory because only low-rank adapters are trained; 2) Faster training thanks to fewer trainable parameters; 3) Adapters are easy to share without redistributing the base weights.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Viết một câu chào tiếng Việt theo phong cách trang trọng.",
+    "input": "",
+    "output": "Kính chào quý vị, rất hân hạnh được hỗ trợ quý vị hôm nay.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Write a formal English greeting suitable for a business email.",
+    "input": "",
+    "output": "Dear Sir or Madam, I hope this message finds you well, and I appreciate your time in reviewing the matter below.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Tóm tắt khái niệm QLoRA trong 2 câu.",
+    "input": "",
+    "output": "QLoRA là kỹ thuật fine-tune bằng LoRA trên mô hình đã được nén 4-bit (NF4). Nhờ đó, ta có thể fine-tune các mô hình lớn trên GPU phổ thông mà vẫn giữ chất lượng gần với fine-tune đầy đủ.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Summarize what QLoRA is in two sentences.",
+    "input": "",
+    "output": "QLoRA fine-tunes LoRA adapters on top of a 4-bit (NF4) quantized base model. This makes it possible to fine-tune large models on commodity GPUs while preserving most of the quality of full fine-tuning.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Giải thích vì sao nên dùng tập eval khi training.",
+    "input": "",
+    "output": "Tập eval giúp đo lường khả năng tổng quát hóa của mô hình trên dữ liệu chưa thấy, giúp phát hiện overfitting và lựa chọn checkpoint tốt nhất.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Explain why an evaluation set is necessary during training.",
+    "input": "",
+    "output": "An eval set measures how well the model generalizes to data it hasn't seen, helping you detect overfitting and pick the best checkpoint.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Viết hàm Python tính giai thừa đệ quy.",
+    "input": "",
+    "output": "def factorial(n: int) -> int:\n    return 1 if n <= 1 else n * factorial(n - 1)",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Write a Python function that computes the factorial recursively.",
+    "input": "",
+    "output": "def factorial(n: int) -> int:\n    return 1 if n <= 1 else n * factorial(n - 1)",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Đặt tên 5 hyperparameter quan trọng khi fine-tune LLM.",
+    "input": "",
+    "output": "1) learning rate; 2) số epoch / max_steps; 3) batch size hiệu dụng; 4) max sequence length; 5) cấu hình LoRA (r, alpha, dropout).",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Name five hyperparameters that matter most when fine-tuning an LLM.",
+    "input": "",
+    "output": "1) Learning rate; 2) number of epochs / max_steps; 3) effective batch size; 4) max sequence length; 5) LoRA configuration (r, alpha, dropout).",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Sửa lỗi chính tả trong câu sau.",
+    "input": "Học máy là sự kết quả của thông kê và máy tính.",
+    "output": "Học máy là kết quả của sự kết hợp giữa thống kê và khoa học máy tính.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Fix the spelling in the following sentence.",
+    "input": "Machine lerning is the resut of statistcs and computre science.",
+    "output": "Machine learning is the result of statistics and computer science.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Trả lời ngắn gọn: Transformer là gì?",
+    "input": "",
+    "output": "Transformer là kiến trúc mạng nơ-ron dựa trên cơ chế self-attention, được giới thiệu năm 2017, đặt nền móng cho hầu hết LLM hiện nay.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Briefly: what is a Transformer?",
+    "input": "",
+    "output": "A Transformer is a neural network architecture based on self-attention, introduced in 2017, that underpins most modern LLMs.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Liệt kê các bước cơ bản trong pipeline fine-tuning một LLM.",
+    "input": "",
+    "output": "1) Chuẩn bị và làm sạch dữ liệu; 2) Tokenize theo tokenizer của mô hình; 3) Cấu hình LoRA / QLoRA; 4) Huấn luyện với SFTTrainer; 5) Đánh giá trên tập eval; 6) Lưu adapter và triển khai.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "List the basic steps in an LLM fine-tuning pipeline.",
+    "input": "",
+    "output": "1) Prepare and clean data; 2) Tokenize with the model's tokenizer; 3) Configure LoRA / QLoRA; 4) Train with SFTTrainer; 5) Evaluate on the eval set; 6) Save the adapter and deploy.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Cho biết mục đích của warmup ratio trong learning rate scheduler.",
+    "input": "",
+    "output": "Warmup giúp learning rate tăng dần từ 0 lên giá trị tối đa trong những bước đầu, tránh việc cập nhật mạnh khi mô hình chưa ổn định và giảm rủi ro phân kỳ.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "What is the purpose of warmup in a learning-rate scheduler?",
+    "input": "",
+    "output": "Warmup gradually raises the learning rate from zero to its peak in the first steps, avoiding large updates while the model is still unstable and reducing the risk of divergence.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Trả lời ngắn: Bạn là ai?",
+    "input": "",
+    "output": "Tôi là một trợ lý AI được fine-tune để hỗ trợ học tập và lập trình.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Briefly: who are you?",
+    "input": "",
+    "output": "I'm an AI assistant fine-tuned to help with study and programming tasks.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Giải thích gradient checkpointing.",
+    "input": "",
+    "output": "Gradient checkpointing là kỹ thuật đánh đổi tốc độ lấy bộ nhớ: chỉ lưu một số activation và tính lại trong backward pass, giúp huấn luyện mô hình lớn trên GPU ít VRAM.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Explain gradient checkpointing.",
+    "input": "",
+    "output": "Gradient checkpointing trades compute for memory: it stores only some activations and recomputes the rest during the backward pass, letting you train larger models on GPUs with less VRAM.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Cho biết khác biệt giữa BLEU và ROUGE.",
+    "input": "",
+    "output": "BLEU đo độ chính xác của n-gram trùng giữa output và tham chiếu (dùng nhiều cho dịch máy). ROUGE đo recall của n-gram, longest common subsequence và thường dùng cho tóm tắt.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "What's the difference between BLEU and ROUGE?",
+    "input": "",
+    "output": "BLEU measures n-gram precision against a reference (popular in machine translation). ROUGE measures n-gram recall and longest common subsequence, and is more common in summarization.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Liệt kê 3 lỗi phổ biến khi fine-tune LLM.",
+    "input": "",
+    "output": "1) Dữ liệu huấn luyện ít/đa dạng kém dẫn đến overfit; 2) Quên mask phần prompt khiến loss tính cả phần input; 3) Dùng learning rate quá lớn gây phân kỳ.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "List three common mistakes when fine-tuning an LLM.",
+    "input": "",
+    "output": "1) Too little or too narrow training data leading to overfitting; 2) Forgetting to mask the prompt so loss is computed on the input too; 3) Using a learning rate that is too high and causes divergence.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Tạo một system prompt mẫu để dạy mô hình trả lời theo phong cách thân thiện.",
+    "input": "",
+    "output": "Bạn là trợ lý thân thiện, trả lời ngắn gọn, dùng ví dụ minh họa khi phù hợp, và hỏi lại khi câu hỏi mơ hồ.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Write a system prompt template that makes the model answer in a friendly tone.",
+    "input": "",
+    "output": "You are a friendly assistant. Reply concisely, illustrate with examples when useful, and ask a clarifying question if the request is ambiguous.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Viết một câu thơ về AI.",
+    "input": "",
+    "output": "Mạch nơ-ron thầm lặng, dệt giấc mơ ngôn từ.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Write a one-line poem about AI.",
+    "input": "",
+    "output": "Silent circuits dreaming words into being.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Giải thích vai trò của tokenizer trong NLP.",
+    "input": "",
+    "output": "Tokenizer chuyển văn bản thành chuỗi token (đơn vị con) mà mô hình có thể hiểu, đồng thời đảm bảo tính nhất quán giữa training và inference.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Explain the role of a tokenizer in NLP.",
+    "input": "",
+    "output": "A tokenizer turns text into a sequence of tokens (sub-word units) the model understands, and ensures consistency between training and inference.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Cho biết NF4 trong QLoRA là gì.",
+    "input": "",
+    "output": "NF4 (NormalFloat 4-bit) là định dạng lượng tử hóa 4-bit phù hợp với phân phối chuẩn của trọng số thần kinh, giúp giảm sai số khi nén mà vẫn bảo toàn chất lượng.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "What is NF4 in QLoRA?",
+    "input": "",
+    "output": "NF4 (NormalFloat 4-bit) is a 4-bit quantization format tuned for the normal distribution of neural network weights, reducing quantization error while keeping memory low.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Tôi nên dùng Qwen 1.5B hay 3B?",
+    "input": "",
+    "output": "Nếu hạn chế VRAM hoặc cần tốc độ inference cao, hãy chọn 1.5B; nếu cần chất lượng phản hồi tốt hơn cho nhiệm vụ phức tạp và có GPU đủ mạnh, hãy chọn 3B.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Should I pick Qwen 1.5B or 3B?",
+    "input": "",
+    "output": "Pick 1.5B if you're VRAM-constrained or need fast inference; pick 3B if response quality matters for complex tasks and you have a capable GPU.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Định nghĩa overfitting và một cách phòng tránh.",
+    "input": "",
+    "output": "Overfitting là hiện tượng mô hình học thuộc dữ liệu huấn luyện, mất khả năng tổng quát hoá. Một cách phòng tránh phổ biến là dùng tập validation và early stopping kết hợp regularization (vd. dropout, weight decay).",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Define overfitting and one way to prevent it.",
+    "input": "",
+    "output": "Overfitting is when a model memorizes the training data and loses the ability to generalize. A common preventative is using a validation set with early stopping plus regularization (e.g., dropout, weight decay).",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Giải thích cơ chế self-attention bằng ngôn ngữ đơn giản.",
+    "input": "",
+    "output": "Mỗi token nhìn đến tất cả token còn lại trong chuỗi và quyết định mỗi token đó quan trọng đến mức nào với mình thông qua trọng số attention; sau đó kết hợp thông tin theo trọng số này để tạo biểu diễn mới.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Explain self-attention in plain language.",
+    "input": "",
+    "output": "Each token looks at every other token in the sequence and decides how relevant they are via attention weights, then mixes their information by those weights to produce a new representation.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Viết regex Python kiểm tra email cơ bản.",
+    "input": "",
+    "output": "import re\nEMAIL = re.compile(r'^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$')",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Write a Python regex that validates a basic email address.",
+    "input": "",
+    "output": "import re\nEMAIL = re.compile(r'^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$')",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Sắp xếp danh sách các bước theo thứ tự đúng để training một LLM.",
+    "input": "Tokenize · Backward · Forward · Save checkpoint · Tải dữ liệu · Cập nhật optimizer",
+    "output": "1) Tải dữ liệu; 2) Tokenize; 3) Forward; 4) Backward; 5) Cập nhật optimizer; 6) Save checkpoint.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Order the following steps correctly to train an LLM.",
+    "input": "Tokenize · Backward pass · Forward pass · Save checkpoint · Load data · Optimizer step",
+    "output": "1) Load data; 2) Tokenize; 3) Forward pass; 4) Backward pass; 5) Optimizer step; 6) Save checkpoint.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Tóm tắt nội dung sau trong một câu.",
+    "input": "Mô hình ngôn ngữ lớn được huấn luyện trên hàng tỷ token văn bản. Nhờ đó, chúng có thể sinh văn bản mạch lạc, trả lời câu hỏi, và thậm chí viết mã. Tuy nhiên, chúng cũng có thể tạo ra thông tin sai (hallucination) nếu không được kiểm soát.",
+    "output": "LLM mạnh ở sinh văn bản và lập trình nhờ huấn luyện trên dữ liệu khổng lồ, nhưng vẫn có nguy cơ nói sai sự thật nếu không kiểm soát.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Summarize the text below in one sentence.",
+    "input": "Large language models are trained on billions of tokens of text. As a result they can produce coherent prose, answer questions and even write code. They can also produce false information (hallucinations) if not constrained.",
+    "output": "LLMs are powerful at text generation and coding thanks to massive pretraining, yet they may still hallucinate without guardrails.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Dịch câu sau sang tiếng Anh.",
+    "input": "Học máy giúp máy tính học từ dữ liệu mà không cần lập trình tường minh.",
+    "output": "Machine learning enables computers to learn from data without being explicitly programmed.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Translate the following sentence into Vietnamese.",
+    "input": "Machine learning enables computers to learn from data without being explicitly programmed.",
+    "output": "Học máy giúp máy tính học từ dữ liệu mà không cần được lập trình tường minh.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Tạo prompt zero-shot để mô hình tóm tắt tài liệu.",
+    "input": "",
+    "output": "Bạn là trợ lý tóm tắt. Hãy đọc văn bản dưới đây và viết một bản tóm tắt 3 câu, ưu tiên giữ ý chính và số liệu quan trọng. Văn bản: <<<{document}>>>",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Create a zero-shot prompt that makes the model summarize a document.",
+    "input": "",
+    "output": "You are a summarization assistant. Read the text below and write a 3-sentence summary, prioritizing the main argument and any key numbers. Text: <<<{document}>>>",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Giải thích target_modules trong cấu hình LoRA.",
+    "input": "",
+    "output": "target_modules là danh sách các lớp tuyến tính trong mô hình mà ta sẽ chèn ma trận LoRA vào (ví dụ q_proj, k_proj, v_proj, o_proj). Chọn càng nhiều lớp thì khả năng học của adapter càng cao nhưng cũng tăng số tham số huấn luyện.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Explain target_modules in a LoRA configuration.",
+    "input": "",
+    "output": "target_modules lists the linear layers in the model where LoRA matrices are inserted (e.g., q_proj, k_proj, v_proj, o_proj). More targets give the adapter more capacity but also increase the trainable parameter count.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Sửa đoạn code Python sau cho đúng cú pháp.",
+    "input": "for i in range(10)\n    print(i*2)",
+    "output": "for i in range(10):\n    print(i * 2)",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Fix the syntax errors in the following Python code.",
+    "input": "for i in range(10)\n    print(i*2)",
+    "output": "for i in range(10):\n    print(i * 2)",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Cho biết khi nào nên bật gradient checkpointing.",
+    "input": "",
+    "output": "Bật khi gặp lỗi CUDA OOM hoặc khi dùng chuỗi rất dài; chấp nhận đánh đổi ~20-30% tốc độ để giảm bộ nhớ activation.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "When should you enable gradient checkpointing?",
+    "input": "",
+    "output": "Enable it when you hit CUDA OOM or when working with very long sequences; expect a 20–30% speed hit in exchange for the memory savings.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Viết hàm Python đảo ngược một chuỗi.",
+    "input": "",
+    "output": "def reverse_string(s: str) -> str:\n    return s[::-1]",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Write a Python function that reverses a string.",
+    "input": "",
+    "output": "def reverse_string(s: str) -> str:\n    return s[::-1]",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Liệt kê 4 dấu hiệu nhận biết model bị underfit.",
+    "input": "",
+    "output": "1) Loss training không giảm; 2) Loss training và eval đều cao và gần nhau; 3) Mô hình trả lời chung chung, không nắm domain; 4) Tăng capacity (epochs/r) thì loss giảm rõ.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "List four signs that a model is underfitting.",
+    "input": "",
+    "output": "1) Training loss stays high; 2) Training and eval loss are both high and similar; 3) The model gives generic, off-domain answers; 4) Increasing capacity (more epochs / larger r) clearly lowers the loss.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Trả lời theo định dạng JSON: thông tin về Qwen2.5-1.5B.",
+    "input": "",
+    "output": "{\n  \"family\": \"Qwen2.5\",\n  \"params\": \"1.5B\",\n  \"context_length\": 32768,\n  \"license\": \"Apache-2.0\"\n}",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Reply in JSON: information about Qwen2.5-1.5B.",
+    "input": "",
+    "output": "{\n  \"family\": \"Qwen2.5\",\n  \"params\": \"1.5B\",\n  \"context_length\": 32768,\n  \"license\": \"Apache-2.0\"\n}",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Giải thích perplexity bằng ngôn ngữ phổ thông.",
+    "input": "",
+    "output": "Perplexity đo mức độ 'bối rối' của mô hình khi dự đoán từ tiếp theo: số càng thấp nghĩa là mô hình càng tự tin và dự đoán càng tốt. Tính bằng exp(loss).",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Explain perplexity in plain language.",
+    "input": "",
+    "output": "Perplexity measures how 'surprised' the model is when predicting the next token: lower means more confident and accurate predictions. It is computed as exp(loss).",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Viết hàm Python tính trung bình một danh sách số.",
+    "input": "",
+    "output": "def mean(xs):\n    return sum(xs) / len(xs) if xs else 0.0",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Write a Python function that returns the mean of a list of numbers.",
+    "input": "",
+    "output": "def mean(xs):\n    return sum(xs) / len(xs) if xs else 0.0",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Cho biết khi nào nên dùng packing trong SFTTrainer.",
+    "input": "",
+    "output": "Packing nối nhiều mẫu ngắn thành một chuỗi max_length, giúp tận dụng hết GPU và tăng throughput. Nên bật khi dataset có nhiều mẫu ngắn hơn max_seq_length đáng kể.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "When should you enable packing in SFTTrainer?",
+    "input": "",
+    "output": "Enable packing when many of your samples are much shorter than max_seq_length: it concatenates them into full-length sequences, fully utilizing the GPU and increasing throughput.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Liệt kê 3 chiến lược chống hallucination.",
+    "input": "",
+    "output": "1) Tạo dữ liệu fine-tune chứa các câu trả lời 'tôi không biết' khi thiếu thông tin; 2) Kết hợp RAG để cung cấp ngữ cảnh thực tế; 3) Áp dụng chain-of-thought + verifier để kiểm chứng.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "List three strategies to reduce hallucinations.",
+    "input": "",
+    "output": "1) Add 'I don't know' style answers to your fine-tuning data when information is missing; 2) Use retrieval-augmented generation (RAG) for grounded context; 3) Apply chain-of-thought plus a verifier to validate the final answer.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Trả lời ngắn: Khi nào nên train trên responses only?",
+    "input": "",
+    "output": "Khi muốn mô hình chỉ học cách sinh phần assistant mà không bị ảnh hưởng bởi loss trên prompt người dùng — phù hợp với dữ liệu instruction tuning điển hình.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Briefly: when should you train on responses only?",
+    "input": "",
+    "output": "When you want the model to learn only how to produce assistant turns and not be influenced by loss on the user prompt — the standard choice for typical instruction-tuning data.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Cho biết tác dụng của weight_decay.",
+    "input": "",
+    "output": "weight_decay là regularization L2 nhẹ trên trọng số, giúp giảm overfit; thường để 0.0 hoặc 0.01 trong fine-tune LoRA.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "What does weight_decay do?",
+    "input": "",
+    "output": "weight_decay applies a mild L2 penalty to weights, helping reduce overfitting; in LoRA fine-tuning it is usually set to 0.0 or 0.01.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Tạo bảng so sánh 1.5B vs 3B (Qwen2.5).",
+    "input": "",
+    "output": "| Tiêu chí | 1.5B | 3B |\n|---|---|---|\n| VRAM (4-bit) | ~3 GB | ~6 GB |\n| Tốc độ inference | Nhanh hơn ~1.8× | Chậm hơn |\n| Chất lượng tổng quát | Khá | Tốt hơn rõ rệt |\n| Phù hợp | edge, mobile, prototype | server, sản phẩm |",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Make a comparison table for Qwen2.5 1.5B vs 3B.",
+    "input": "",
+    "output": "| Aspect | 1.5B | 3B |\n|---|---|---|\n| VRAM (4-bit) | ~3 GB | ~6 GB |\n| Inference speed | ~1.8× faster | slower |\n| General quality | Decent | Noticeably better |\n| Best fit | edge / mobile / prototype | server / production |",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Viết script bash để theo dõi GPU.",
+    "input": "",
+    "output": "watch -n 1 nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu --format=csv",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Write a bash one-liner to monitor GPU usage.",
+    "input": "",
+    "output": "watch -n 1 nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu --format=csv",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Sửa lỗi: Tại sao adapter không học gì (loss không đổi)?",
+    "input": "",
+    "output": "Thường do: 1) target_modules sai (không trùng tên layer); 2) lr quá nhỏ; 3) adapter không được requires_grad=True; 4) gradient bị flatten do mixed precision setup sai.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Debug: my LoRA adapter is not learning (loss is flat). Where do I look?",
+    "input": "",
+    "output": "Common causes: 1) target_modules don't match real layer names; 2) learning rate is too small; 3) adapter parameters aren't requires_grad=True; 4) mixed-precision misconfiguration is zeroing out gradients.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Trả lời định dạng list: 5 dataset instruction phổ biến.",
+    "input": "",
+    "output": "- Alpaca\n- ShareGPT\n- Dolly 15K\n- OpenAssistant\n- UltraChat",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Reply as a list: name 5 popular instruction datasets.",
+    "input": "",
+    "output": "- Alpaca\n- ShareGPT\n- Dolly 15K\n- OpenAssistant\n- UltraChat",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Viết câu cảm ơn ngắn gọn cho khách hàng.",
+    "input": "",
+    "output": "Cảm ơn quý khách đã tin tưởng và lựa chọn dịch vụ của chúng tôi.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Write a polite thank-you sentence to a customer.",
+    "input": "",
+    "output": "Thank you for choosing our service — we truly appreciate your trust and look forward to assisting you again.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Cho biết khi nào dùng cosine vs linear LR scheduler.",
+    "input": "",
+    "output": "Cosine giảm mượt và phổ biến cho fine-tune (giúp loss ổn định cuối train). Linear giảm tuyến tính, đơn giản, phù hợp khi số bước nhỏ và muốn giảm đều.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Cosine vs linear LR scheduler — when to use which?",
+    "input": "",
+    "output": "Cosine decays smoothly and is the common default for fine-tuning, helping the loss settle near the end. Linear decays uniformly, is simpler, and is fine when the run is short and you want predictable LR.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Tóm tắt một dòng: vai trò của HF Hub.",
+    "input": "",
+    "output": "HuggingFace Hub là nơi lưu trữ và chia sẻ mô hình, dataset, demo Spaces với versioning theo Git.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "One-line summary: what does the HuggingFace Hub do?",
+    "input": "",
+    "output": "The HuggingFace Hub is a Git-based platform for hosting and sharing models, datasets, and demo Spaces with versioning.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Giải bài toán: Một cửa hàng giảm giá 20% rồi giảm thêm 10% trên giá đã giảm. Tổng % giảm so với giá gốc?",
+    "input": "",
+    "output": "Giá còn lại = 0.8 × 0.9 = 0.72 giá gốc, tức đã giảm 28% tổng cộng (KHÔNG phải 30%).",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Solve: a store discounts an item by 20%, then by another 10% off the discounted price. What's the total discount?",
+    "input": "",
+    "output": "Remaining price = 0.8 × 0.9 = 0.72 of the original, so the total discount is 28% (NOT 30%).",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Viết một câu hỏi rõ ràng để làm rõ yêu cầu mơ hồ.",
+    "input": "Yêu cầu: hãy viết báo cáo.",
+    "output": "Báo cáo này hướng đến đối tượng nào, nội dung trọng tâm là gì, độ dài và định dạng (Word/PDF/Markdown) ra sao?",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Ask one clarifying question to disambiguate the following request.",
+    "input": "Request: please write a report.",
+    "output": "Who is the audience, what is the main subject, what is the desired length, and what format is expected (Word, PDF, or Markdown)?",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Liệt kê 3 mẹo để giảm chi phí inference LLM.",
+    "input": "",
+    "output": "1) Quantize sang 4-bit/8-bit; 2) Dùng KV-cache và batching tốt; 3) Chọn mô hình nhỏ hơn (distill) nếu chất lượng vẫn đạt yêu cầu.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "List three tips to lower LLM inference cost.",
+    "input": "",
+    "output": "1) Quantize to 4-bit or 8-bit; 2) Use KV-cache and good batching; 3) Pick a smaller model (e.g., distilled) when its quality still meets requirements.",
+    "meta": {
+      "lang": "en"
+    }
+  },
+  {
+    "instruction": "Trả lời câu hỏi với system role là 'chuyên gia y tế'.",
+    "input": "Đau đầu kéo dài có nguy hiểm không?",
+    "output": "Đau đầu kéo dài có thể có nhiều nguyên nhân, từ stress, thiếu ngủ đến các bệnh lý nghiêm trọng. Tôi không thể chẩn đoán qua văn bản — nếu cơn đau kéo dài hơn vài ngày, cường độ tăng, hoặc kèm các dấu hiệu thần kinh (mờ mắt, nói khó, yếu liệt), bạn nên đến cơ sở y tế để được khám trực tiếp.",
+    "meta": {
+      "lang": "vi"
+    }
+  },
+  {
+    "instruction": "Answer the question while taking the role of a medical advisor.",
+    "input": "Are persistent headaches dangerous?",
+    "output": "Persistent headaches can have many causes, from stress and lack of sleep to more serious conditions. I cannot diagnose through text — if the pain lasts more than a few days, intensifies, or is accompanied by neurological symptoms (blurred vision, slurred speech, weakness), please see a clinician in person.",
+    "meta": {
+      "lang": "en"
+    }
+  }
+]

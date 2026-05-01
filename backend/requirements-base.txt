@@ -1,0 +1,33 @@
+# Phụ thuộc TỐI THIỂU để chạy backend (web/API/DB/quản lý dataset).
+# KHÔNG kèm torch/transformers — phù hợp khi chỉ muốn dùng UI để quản lý
+# dataset, hoặc khi đang debug pipeline data trên Python quá mới (3.13/3.14)
+# nơi torch chưa có wheel.
+#
+# Khi cần huấn luyện thực sự, cài thêm requirements-ml.txt trên Python 3.12.
+
+# Core
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+loguru>=0.7.2
+PyYAML>=6.0.0
+
+# Web
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+websockets>=12.0
+httpx>=0.27.0
+
+# Database
+sqlalchemy>=2.0.30
+aiosqlite>=0.20.0
+alembic>=1.13.0
+
+# Utilities
+psutil>=5.9.0
+numpy>=1.26.0
+
+# Test
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

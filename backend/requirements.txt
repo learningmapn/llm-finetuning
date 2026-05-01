@@ -1,0 +1,62 @@
+# =============================================================================
+# Yêu cầu Python: 3.12 (khuyến nghị) — cũng hỗ trợ 3.10 / 3.11.
+# KHÔNG dùng 3.13 hoặc 3.14 — torch chưa có wheel ổn định.
+#
+# Cài đặt:
+#   python3.12 -m venv .venv
+#   source .venv/bin/activate            # Windows: .venv\Scripts\activate
+#   pip install --upgrade pip
+#   pip install -r requirements.txt
+#
+# Lưu ý kiến trúc (chỉ macOS):
+#   - macOS arm64 (Apple Silicon): cài bình thường, lấy torch mới nhất.
+#   - macOS x86_64 (Intel hoặc venv chạy qua Rosetta): chỉ cài được torch
+#     <= 2.2.x. Range >= 2.2.0 dưới đây tự xử lý.
+#   - Kiểm tra: python -c "import platform; print(platform.machine())"
+# =============================================================================
+
+# Core
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+loguru>=0.7.2
+PyYAML>=6.0.0
+
+# Web framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+websockets>=12.0
+httpx>=0.27.0
+
+# Database
+sqlalchemy>=2.0.30
+aiosqlite>=0.20.0
+alembic>=1.13.0
+
+# ML stack
+torch>=2.2.0
+transformers>=4.40.0
+accelerate>=0.30.0
+peft>=0.10.0
+trl>=0.9.0
+datasets>=2.18.0
+sentencepiece>=0.2.0
+tokenizers>=0.19.0
+
+# Tuỳ chọn (chỉ Linux/Windows + CUDA) — KHÔNG cài trên macOS
+# bitsandbytes>=0.43.0
+
+# Tuỳ chọn (CUDA, build từ source) — KHÔNG cài trên macOS
+# flash-attn>=2.5.0
+
+# Utilities
+psutil>=5.9.0
+numpy>=1.26.0
+pandas>=2.2.0
+tqdm>=4.66.0
+rich>=13.7.0
+
+# Test
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

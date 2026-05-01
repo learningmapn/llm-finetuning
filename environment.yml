@@ -1,0 +1,21 @@
+# Conda environment cho LLM Fine-tuning Platform.
+# Cách dùng: PHƯƠNG ÁN THAY THẾ cho venv. Phương án chính dùng venv với
+# Python 3.12 — xem README.md.
+#
+# Cách dùng:
+#   conda env create -f environment.yml
+#   conda activate llmft
+#
+# Sau khi activate, kiểm tra kiến trúc (chỉ macOS):
+#   python -c "import platform; print(platform.machine())"
+#   - 'arm64'  trên Apple Silicon — đúng
+#   - 'x86_64' trên Mac ARM ⇒ conda là bản x86 (Rosetta), cài lại Miniforge arm64.
+
+name: llmft
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip>=24.0
+  - pip:
+      - -r backend/requirements.txt

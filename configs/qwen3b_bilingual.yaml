@@ -1,0 +1,43 @@
+# Fine-tune Qwen2.5-3B với QLoRA 4-bit trên dataset song ngữ VI+EN.
+# Cấu hình hướng tới chạy thực tế trên GPU NVIDIA ≥ 12 GB VRAM (hoặc Apple Silicon
+# với 4bit=false, batch=1).
+name: qwen3b-alpaca-bilingual
+base_model: Qwen/Qwen2.5-3B-Instruct
+
+dataset:
+  source: ../data/samples/alpaca_bilingual_mini.json
+  format: alpaca
+  max_length: 2048
+  eval_ratio: 0.1
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+training:
+  num_train_epochs: 3
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 16
+  learning_rate: 0.00015
+  warmup_ratio: 0.03
+  lr_scheduler_type: cosine
+  weight_decay: 0.0
+  max_seq_length: 2048
+  packing: true
+  gradient_checkpointing: true
+  bf16: true
+  fp16: false
+  optim: adamw_torch
+  eval_steps: 10
+  save_steps: 50
+  logging_steps: 2
+  save_total_limit: 3
+  max_steps: -1
+
+quantization:
+  load_in_4bit: true
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_compute_dtype: bfloat16
+  bnb_4bit_use_double_quant: true

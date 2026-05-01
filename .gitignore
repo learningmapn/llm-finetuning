@@ -1,0 +1,268 @@
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+sdist/
+wheels/
+develop-eggs/
+share/python-wheels/
+MANIFEST
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Type checkers / linters
+.mypy_cache/
+.dmypy.json
+.ruff_cache/
+.pyre/
+.pytype/
+.pylint.d/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+*.lock.txt
+requirements.lock.txt
+requirements.lock
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# =============================================================================
+# Node / Frontend
+# =============================================================================
+node_modules/
+.npm/
+.yarn/
+.pnp.*
+.pnpm-store/
+
+# Vite / Webpack output
+frontend/dist/
+frontend/build/
+.vite/
+.cache/
+
+# Frontend env (local overrides)
+frontend/.env.local
+frontend/.env.*.local
+frontend/.env.development.local
+frontend/.env.production.local
+
+# Misc
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+
+# =============================================================================
+# IDE / Editor
+# =============================================================================
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.fleet/
+.vs/
+.history/
+*.swp
+*.swo
+*.swn
+*.bak
+*~
+\#*\#
+.\#*
+
+# =============================================================================
+# OS
+# =============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# =============================================================================
+# Secrets & credentials
+# =============================================================================
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.crt
+*.cer
+secrets.yaml
+secrets.yml
+secrets.json
+credentials.json
+*.token
+
+# Hugging Face / W&B / OpenAI tokens
+.huggingface/
+.cache/huggingface/
+.netrc
+
+# =============================================================================
+# Logs
+# =============================================================================
+*.log
+*.log.*
+/logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# =============================================================================
+# Databases
+# =============================================================================
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Backend SQLite
+backend/llmft.db
+backend/llmft.db-journal
+backend/*.sqlite
+
+# Alembic working files (migrations themselves are tracked)
+backend/alembic/versions/*.pyc
+
+# =============================================================================
+# Project — Data
+# =============================================================================
+# Raw uploads & intermediate processed datasets are user-generated; the
+# committed sample files in data/samples/ are kept (whitelisted below).
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/samples/
+!data/samples/**
+
+# =============================================================================
+# Project — Training outputs
+# =============================================================================
+outputs/checkpoints/*
+outputs/adapters/*
+outputs/logs/*
+outputs/**/runs/
+outputs/**/wandb/
+!outputs/checkpoints/.gitkeep
+!outputs/adapters/.gitkeep
+!outputs/logs/.gitkeep
+
+# =============================================================================
+# ML model weights & caches
+# =============================================================================
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.tflite
+*.h5
+
+# Hugging Face cache (via HF_HOME)
+hf_cache/
+backend/hf_cache/
+.cache/huggingface/
+
+# Other ML caches
+.cache/torch/
+.cache/transformers/
+
+# Experiment trackers
+wandb/
+mlruns/
+mlflow-artifacts/
+lightning_logs/
+tb_logs/
+tensorboard/
+runs/
+
+# =============================================================================
+# Generated docs / reports
+# =============================================================================
+docs/_build/
+site/
+.docusaurus/
+
+# =============================================================================
+# Misc
+# =============================================================================
+*.tmp
+*.temp
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+.scratch/
+scratch/
+TODO.local.md
+NOTES.local.md
