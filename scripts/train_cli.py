@@ -155,6 +155,33 @@ class LiveDrainer:
 # =============================================================================
 
 
+def _path_candidates(src_str: str, config_path: Path) -> list[Path]:
+    """Trả về các vị trí có thể chứa dataset, theo thứ tự ưu tiên.
+
+    Ưu tiên 1: relative tới thư mục chứa file config (cách config hay viết).
+    Ưu tiên 2: relative tới project ROOT.
+    Ưu tiên 3: relative tới cwd.
+    Ưu tiên 4: absolute path nguyên gốc (nếu user đã đưa absolute).
+    """
+    p = Path(src_str)
+    if p.is_absolute():
+        return [p]
+    return [
+        (config_path.parent / p).resolve(),    # vd. configs/../data/... = project_root/data/...
+        (ROOT / p).resolve(),                  # với path 'data/samples/...' nếu có
+        (Path.cwd() / p).resolve(),            # nếu user đặt path tương đối tới cwd
+        Path(src_str),                         # cuối cùng — chính xác như user truyền
+    ]
+
+
+def _resolve_dataset_path(src_str: str, config_path: Path) -> Path | None:
+    """Tìm file dataset thực sự tồn tại; None nếu không thấy ở mọi vị trí."""
+    for cand in _path_candidates(src_str, config_path):
+        if cand.exists():
+            return cand
+    return None
+
+
 def _print_environment() -> None:
     section("Environment")
     kv("Python", sys.version.split()[0])
@@ -243,12 +270,20 @@ def main() -> int:
 
     # 1) Xử lý dataset → train.jsonl/eval.jsonl
     section("Dataset preprocessing")
-    src = (ROOT / raw["dataset"]["source"]).resolve()
-    if not src.exists():
-        # thử với đường dẫn tuyệt đối từ cwd
-        src = Path(raw["dataset"]["source"]).resolve()
-    if not src.exists():
-        print(colored(f"ERROR: Không tìm thấy dataset source: {raw['dataset']['source']}", C.RED), file=sys.stderr)
+    src_str = raw["dataset"]["source"]
+    src = _resolve_dataset_path(src_str, config_path)
+    if src is None:
+        tried = _path_candidates(src_str, config_path)
+        print(colored(f"ERROR: Không tìm thấy dataset source: {src_str}", C.RED), file=sys.stderr)
+        print(colored("  Đã thử các vị trí:", C.GREY), file=sys.stderr)
+        for c in tried:
+            print(colored(f"    - {c}", C.GREY), file=sys.stderr)
+        print(colored(
+            "\n  Gợi ý: paths trong YAML thường relative tới file YAML đó. "
+            "Ví dụ trong configs/qwen15b_vi.yaml: '../data/samples/alpaca_vi_mini.json' "
+            "= đi ra khỏi configs/ rồi vào data/samples/.",
+            C.YELLOW,
+        ), file=sys.stderr)
         return 2
 
     processed_dir = ROOT / "data" / "processed" / config_path.stem
